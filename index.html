@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>QWER 應援練習</title>
+<meta name="description" content="韓國女團 QWER 的非官方應援練習。18 首歌，逐句附韓文、空耳和中文意思。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/black-han-sans@5.3.1/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/nanum-pen-script@5.3.1/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-tc@5.3.2/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-tc@5.3.2/900.css">
+<style>
+:root{--y:#ffd21f;--k:#16130f;--w:#fff;--q:#f4f1ee;--m:#ff3f93;--b:#38a9f5;--g:#35cf76;--big:"Black Han Sans","Noto Sans TC",sans-serif;--pen:"Nanum Pen Script","Noto Sans TC",cursive}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;color-scheme:light;background:var(--y);color:var(--k);font:500 16px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;height:100vh;height:100dvh;overflow:hidden}
+h1,h2,p{margin:0}button,select,input{font:inherit;color:inherit}button{min-height:44px;cursor:pointer;border:0;background:none;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}a{color:inherit;text-underline-offset:3px}
+main{height:100%;position:relative}.scr{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden}
+.btn{background:var(--w);border:3px solid var(--k);border-radius:8px;padding:8px 16px;font-weight:900}
+.btn:hover{background:var(--q)}.btn:active{transform:translateY(2px)}.go{background:var(--k);color:var(--y);font-size:20px}.go:hover{background:#352e25}
+.btn:disabled{opacity:.4;cursor:default}.row{display:flex;gap:10px}.row>*{flex:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<style>
+#home{display:grid;grid-template-rows:auto 1fr auto;align-items:center}
+#home h1{font:400 min(31.5vw,50vh)/.78 var(--big);text-align:center;letter-spacing:-.03em;padding:.12em 0 0;white-space:nowrap}
+.board{position:relative;width:min(100%,900px);margin:0 auto;padding:0 14px}
+.cable{position:absolute;left:-60vw;right:-60vw;top:16%;height:70%;width:calc(100% + 120vw);z-index:0}
+.peds{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,2.4vw,26px)}
+.ped{--c:var(--q);background:var(--c);border:3px solid var(--k);border-radius:12px;padding:10px 6px 14px;display:grid;justify-items:center;gap:clamp(6px,1.4vh,14px);touch-action:none;box-shadow:0 9px 0 var(--k)}
+.p1{--c:var(--m)}.p2{--c:var(--b)}.p3{--c:var(--g)}
+.ped:active,.ped.on{transform:translateY(5px);box-shadow:0 4px 0 var(--k)}
+.kn{display:flex;gap:clamp(4px,1vw,12px)}.kn i{width:clamp(15px,3.6vw,32px);aspect-ratio:1;border-radius:50%;background:var(--k);position:relative}.kn i::after{content:"";position:absolute;left:calc(50% - 1.5px);top:3px;width:3px;height:36%;background:var(--w);transform-origin:50% 128%;transform:rotate(var(--r))}
+.ped b{font:400 clamp(34px,9vw,76px)/.9 var(--big)}.ped span{font-weight:900;font-size:clamp(13px,3vw,17px);line-height:1.2}
+.led{width:12px;height:12px;border-radius:50%;background:#5b1420;border:2px solid var(--k)}.on .led{background:#ff2d2d;box-shadow:0 0 0 4px rgba(255,45,45,.35)}
+.sw{width:clamp(34px,8vw,58px);aspect-ratio:1;border-radius:50%;background:#c9ced6;border:3px solid var(--k);box-shadow:inset 0 0 0 5px #e8ebef}
+.foot{width:min(100%,900px);margin:auto;padding:26px 14px 16px;display:grid;gap:10px}.foot .go{font-size:24px;padding-block:12px}.foot>p{font-size:13px;text-align:center}
+#call{min-height:92px;display:grid;place-content:center;justify-items:center;text-align:center;gap:2px}#call p{font-weight:900}#call b{font:400 clamp(32px,8vw,46px)/1.05 var(--big)}#call strong{font-weight:900;font-size:21px;line-height:1.3}
+</style>
+<section class="scr" id="home">
+  <h1 aria-label="QWER 應援練習">QWER</h1>
+  <div class="board"><svg class="cable" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C150 10 170 190 330 120S520 30 640 110 850 190 930 90 1100 60 1200 150" fill="none" stroke="#16130f" stroke-width="9" vector-effect="non-scaling-stroke"/></svg>
+    <div class="peds">
+      <button class="ped p0" aria-label="Q，Chodan，鼓"><div class="kn"><i style="--r:-60deg"></i><i style="--r:30deg"></i></div><div class="led"></div><b>Q</b><span>Chodan<br>鼓</span><div class="sw"></div></button>
+      <button class="ped p1" aria-label="W，Magenta，貝斯"><div class="kn"><i style="--r:80deg"></i><i style="--r:-20deg"></i></div><div class="led"></div><b>W</b><span>Magenta<br>貝斯</span><div class="sw"></div></button>
+      <button class="ped p2" aria-label="E，Hina，吉他"><div class="kn"><i style="--r:10deg"></i><i style="--r:120deg"></i></div><div class="led"></div><b>E</b><span>Hina<br>吉他</span><div class="sw"></div></button>
+      <button class="ped p3" aria-label="R，Siyeon，主唱"><div class="kn"><i style="--r:-110deg"></i><i style="--r:50deg"></i></div><div class="led"></div><b>R</b><span>Siyeon<br>主唱</span><div class="sw"></div></button>
+    </div></div>
+  <div class="foot"><div id="call" aria-live="polite"><p>踩一顆效果器，學喊她的名字</p></div><button class="btn go" id="toSelect">選歌練應援</button><div class="row"><button class="btn" data-open="help">怎麼練</button><button class="btn" data-open="set">設定</button></div><p>粉絲自製，與 QWER 及所屬公司無關。歌曲由 YouTube 官方播放器播放。</p></div>
+</section>
+<style>
+#select{display:grid;grid-template-rows:auto 1fr;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 14px}.top h2{font:400 26px/1 var(--big)}.top button{font-weight:900}
+.paper{position:relative;margin:6px 16px 0;background:var(--w);min-height:0;display:flex;transform:rotate(-.5deg)}
+.paper::before,.paper::after{content:"";position:absolute;top:-10px;width:92px;height:24px;background:var(--k);z-index:2}.paper::before{left:-14px;transform:rotate(-24deg)}.paper::after{right:-14px;transform:rotate(20deg)}
+#list{flex:1;overflow-y:auto;margin:0;padding:14px 0 20px;list-style:none}
+#list button{width:100%;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:8px;align-items:center;text-align:left;padding:2px 18px 2px 10px;min-height:52px}
+#list i{font:400 27px/1 var(--pen);text-align:right}#list span{font:400 32px/1 var(--pen)}#list small{font:500 13px/1.3 "Noto Sans TC",sans-serif;margin-left:8px;color:#5d564d}
+#list em{font-style:normal;font-weight:900;font-size:13px;background:var(--m);color:#16130f;padding:1px 7px;margin-left:8px;vertical-align:4px;border-radius:3px;font-family:"Noto Sans TC",sans-serif;white-space:nowrap}
+#list em.fan{background:var(--b)}#list b{font-weight:900;font-size:15px;white-space:nowrap}#list b.all{color:#c4005f}
+#list button:hover,#list button:active{background:linear-gradient(var(--y),var(--y)) no-repeat 0 62%/100% 66%}
+@media(min-width:900px){#select{grid-template-rows:auto 1fr;padding:0 max(24px,calc(50vw - 520px)) 24px}.top{padding-inline:0}#list{columns:2;column-gap:20px}#list li{break-inside:avoid}}
+</style>
+<section class="scr" id="select" hidden>
+  <header class="top"><button data-go="home">‹ 首頁</button><h2>SET LIST</h2><button data-open="set">設定</button></header>
+  <div class="paper"><ul id="list"></ul></div>
+</section>
+<style>
+.body{width:min(100%,640px);margin:auto;padding:10px 18px 28px;display:grid;gap:16px}
+.dlg{z-index:5;background:var(--y)}.dlg .top{position:sticky;top:0;background:var(--y);z-index:1;width:min(100%,640px);margin:auto}
+.set{display:grid;gap:4px}.set label{font-weight:900}input[type=range]{width:100%;height:44px;accent-color:var(--k)}
+#prac{background:var(--y)}
+.pwrap{width:min(100%,1180px);margin:auto;padding:0 16px 96px;display:grid;gap:14px}
+#pT{font:400 clamp(28px,7vw,46px)/1.05 var(--big);overflow-wrap:anywhere}#pBy{font-weight:900;font-size:14px}
+#pv{aspect-ratio:16/9;min-height:200px;width:100%;background:#000;position:relative}#pv iframe{display:block;width:100%;height:100%;border:0;position:absolute;inset:0}
+.pc{background:var(--w);border:3px solid var(--k);border-radius:12px;padding:16px 18px;min-height:236px;display:grid;align-content:center;justify-items:center;text-align:center;gap:4px}
+.pc.on{background:var(--m)}.pc.wait{background:var(--q)}
+#cN{font-weight:900;font-size:14px}#cK{font:400 clamp(30px,8.6vw,54px)/1.12 var(--big);overflow-wrap:anywhere}#cE{font-weight:900;font-size:clamp(24px,6.8vw,40px);line-height:1.2}#cM{font-size:17px}#cT{font-weight:900;font-size:15px;font-variant-numeric:tabular-nums;min-height:24px}#cX{font-size:14px;margin-top:4px}#cX b{font:400 17px/1.2 var(--big)}
+.dots{display:flex;gap:9px;height:16px;margin-top:6px}.dots i{width:14px;height:14px;border-radius:50%;border:3px solid var(--k)}.dots i.on{background:var(--k)}
+.tog{display:flex;flex-wrap:wrap;gap:8px}.tog button{border:3px solid var(--k);border-radius:99px;padding:4px 14px;font-weight:900;background:var(--w)}.tog button[aria-pressed=true]{background:var(--k);color:var(--y)}
+.nudge{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;text-align:center}.nudge .btn{padding-inline:6px;font-size:15px}#nV{font-weight:900;min-width:86px}
+#pL{list-style:none;margin:0;padding:0;background:var(--w);border:3px solid var(--k);border-radius:12px;overflow:hidden}
+#pL button{width:100%;display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;text-align:left;align-items:center;padding:7px 14px;border-bottom:2px solid #ddd6ca}#pL button[aria-current=true]{background:var(--y)}
+#pL i{font-style:normal;font-size:14px}#pL b{font:400 21px/1.15 var(--big)}#pL span{display:block;font-weight:900;font-size:15px;line-height:1.35}
+.pbar{position:fixed;left:0;right:0;bottom:0;background:var(--k);padding:10px 16px;display:grid;grid-template-columns:52px minmax(0,460px) auto 52px;justify-content:center;gap:10px;z-index:2}.pbar .btn{padding-inline:4px}.pbar #pOk{padding-inline:12px}.pbar #pOk[aria-pressed=true]{background:var(--g)}#cW{display:flex;gap:8px;justify-content:center}#cW span{border:3px solid var(--k);border-radius:99px;padding:0 12px;font-weight:900;font-size:14px}#pL button.ok i::after{content:"✓";display:block;font-weight:900;color:#0b7a37}.pbar .go{background:var(--y);color:var(--k)}.pbar .go:hover{background:#ffe066}
+@media(min-width:900px){.pwrap{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start;column-gap:24px}.pwrap>header{grid-column:1/-1}.pr{display:grid;gap:14px}#pL{max-height:52vh;overflow-y:auto}}
+@media(min-width:900px){.pl,.pr{display:grid;gap:14px}}
+@media(max-width:899px){.pl,.pr{display:contents}#vs{order:0}#pv{order:1}.pc{order:2;min-height:196px;padding:10px 14px}.tog{order:3}.nudge{order:4}.pl>p{order:5}#pL{order:6}.pwrap{gap:12px}#prac .top{padding-block:2px}}
+</style>
+<section class="scr" id="prac" hidden>
+  <div class="pwrap">
+    <header><div class="top" style="padding-inline:0"><button data-go="select">‹ 回到歌單</button><button data-open="set">設定</button></div><h2 id="pT"></h2><p id="pBy"></p></header>
+    <div class="pl"><div class="tog" id="vs" role="group" aria-label="影片版本"></div><div id="pv"></div>
+      <div class="tog" role="group" aria-label="顯示"><button data-p="ko">韓文</button><button data-p="ear">空耳</button><button data-p="rom">拼音</button><button data-p="zh">中文</button><button data-p="cue">提示音</button><button data-p="loop">重複這句</button><button id="spd">1 倍速</button><button id="shr">分享</button></div>
+      <div class="nudge"><button class="btn" id="nE">提早 0.1 秒</button><span id="nV" aria-live="polite"></span><button class="btn" id="nL">延後 0.1 秒</button></div>
+      <p style="font-size:14px" id="nH"></p></div>
+    <div class="pr"><div class="pc" id="pc"><p id="cN"></p><p id="cT"></p><p id="cW"></p><p id="cK" lang="ko"></p><p id="cE"></p><p id="cR"></p><p id="cM"></p><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><p id="cX"></p></div>
+      <ol id="pL"></ol></div>
+  </div>
+  <div class="pbar"><button class="btn" id="pP" aria-label="上一句">‹</button><button class="btn go" id="pGo">開始練習</button><button class="btn" id="pOk" aria-pressed="false">會喊了</button><button class="btn" id="pN" aria-label="下一句">›</button></div>
+</section>
+<section class="scr dlg" id="help" hidden role="dialog" aria-label="怎麼練"><header class="top"><h2>怎麼練</h2><button data-close>關閉</button></header>
+  <div class="body"><p>選一首歌，按「開始練習」。每句開始前有三下提示音，卡片變成粉紅色就開口喊。唸完會自動接下一句。</p>
+    <p>跟不上就放慢到 0.75 或 0.5 倍，或打開「重複這句」。會了就按「會喊了」，歌單會記下每首練到幾句。</p>
+    <p>喊名字時用的是本名，不是藝名，所以卡片上會標出是哪位成員。首頁的四顆效果器可以先練這四個名字。</p>
+    <p>標「官方應援」的歌有教學影片，可以在影片上方切換。「粉絲應援」是粉絲整理的版本，現場喊法可能不同。</p>
+    <p>演唱會前請再看一次教學影片：<a href="https://www.youtube.com/watch?v=6nLIeAkjb_E" target="_blank" rel="noopener">Dear</a>、<a href="https://www.youtube.com/watch?v=vqfSealefyQ" target="_blank" rel="noopener">CEREMONY</a>、<a href="https://www.youtube.com/watch?v=i2fkN1WX1n0" target="_blank" rel="noopener">T.B.H 和 My Name is Malguem</a>（粉絲轉載）。</p>
+    <p style="font-size:14px">部分歌曲的速度和起拍時間，參考自 osu! 社群製譜者 Ma1veRia、marina、secXcscX、Dayzeek、Ilham、LycaonMyHusband、fervent、Ma Yuyu 的公開資料；歌詞時間點參考 LRCLIB；應援詞與空耳由粉絲整理。</p></div></section>
+<section class="scr dlg" id="set" hidden role="dialog" aria-label="設定">
+  <header class="top"><h2>設定</h2><button data-close>關閉</button></header>
+  <div class="body">
+    <div class="set"><label for="off">整體延遲校正：<span id="offV"></span></label><input type="range" id="off" min="-300" max="300" step="5"><p style="font-size:14px">藍牙耳機通常要往正的方向調。</p></div>
+    <div class="set"><label for="hit">提示音音量</label><input type="range" id="hit" min="0" max="100"></div>
+    <button class="btn" id="copyData">複製校正資料</button>
+    <button class="btn" id="forget">清除這首歌的紀錄</button>
+  </div>
+</section>
+<style>#busy{position:absolute;inset:0;z-index:9;background:var(--y);display:grid;place-content:center;text-align:center;gap:16px;padding:24px;font-weight:900;font-size:20px}</style>
+<div id="busy" hidden role="alert"><p id="busyT"></p><button class="btn go" id="busyOk">知道了</button></div>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+/* 歌曲資料。bpm 為 null 代表查不到；first 是第一小節第一拍（秒），null 代表直接用應援詞的秒數。
+   有 first 的時間資料參考 osu! 公開譜面的時間點，只用了速度與起拍。 */
+const SONGS=[
+ ['tbh','T.B.H','고민중독','pbELDkeLdho',176,178,3.394,[46.54,68.11,101.82,123.39,142.27,163.84],'heart'],
+ ['malguem','My Name is Malguem','내 이름 맑음','9yfrVqCcrS0',189,148,-.525,[62.72,88.66,117.85,141.97,147.45,171.16],'letter'],
+ ['discord','Discord','','-kcZNuFYnns',168,132,1.472,[45.11,59.65,103.29,117.84,136.01,150.56],'chat'],
+ ['dear','Dear','눈물참기','SUx0-btw2nQ',203,168,.034,[48.61,71.46,117.18,140.03,165.75,188.61],'letter'],
+ ['ceremony','CEREMONY','','uXgk1YLRIN0',197,164,null,[49.9,77.5,120.2,143.6,158.3,191.7],'stage'],
+ ['rebound','REBOUND','메아리','5kf41s91RE8',213,180,.362,[56.36,77.7,121.7,143.03,183.03,199.03],'train'],
+ ['fakeidol','FAKE IDOL','가짜 아이돌','UTc81pAAEsc',160,165,.541,[42,54.5,100.1,111.7,135.1,148.5],'stage'],
+ ['behappy','Be Happy','행복해져라','PRH8JkIe0Ho',170,95,null,[42.6,66.2,95.9,117.6,136.2,157],'heart'],
+ ['harmony','Harmony of Stars','별의 하모니','1BTTbopyDWw',210,148,null,[50.7,75,102.3,126.8,154,178.6],'train'],
+ ['dday','D-Day','','YCaTtV9zu6A',175,108,null,[39.8,66.8,102,119.8,137.6,164.6],'store'],
+ ['overdrive','OVERDRIVE','','kdPfMUAzmSo',173,175,.197,[44.1,66.2,101.6,124,136.6,163],'train'],
+ ['diary','Secret Diary','수수께끼 다이어리','H6alWf2odU8',162,142,.231,[34.03,61.08,88.12,101.64,116.85,143.9],'chat'],
+ ['g9jb','G9JB','지구정복','a0OkChjJWl8',205,null,null,[53.3,88.6,114.3,137,157.3,201],'store'],
+ ['soda','SODA','','SKztjYndS_s',179,137,.725,[49.78,77.81,105.83,133.86,161.89,174.59],'stage'],
+ ['freedumb','Free-Dumb','자유선언','Tor2ElSVEAk',159,null,null,[49,73,97,109,122,157],'stage'],
+ ['love','Let’s Love','사랑하자','91Mn22CFvCE',173,null,null,[52.5,79.8,103.8,117.4,128.2,169],'stage'],
+ ['hash','#QWER','검색어는 QWER','8-XjAXrS0bs',161,null,null,[43.9,68,103.9,112,132.9,154],'stage'],
+ ['ferris','Ferris Wheel','대관람차','cmnJZFlKXUU',221,165,7.105,[53.65,76.92,123.47,146.74,158.38,181.65],'stage']
+].map(([id,name,kr,yt,dur,bpm,first,cho,scene])=>({id,name,kr,yt,dur,bpm,first,cho,scene}));
+
+/* 官方應援。n 是從第一拍算起的第幾小節；hits 是 [拍, 種類]，種類 0 拍手 1 喊 2 唱；when 用在應援詞表。
+   位置比對自官方應援影片。只收錄口號、成員名字和單字，不收歌詞。 */
+const at=(n,len,text,sub,hits,when)=>({n,len,text,sub,hits,when});
+const NAMES=[['홍지혜!','洪紀嘿　hong ji-hye（Chodan）'],['이아희!','以阿伊　lee a-hee（Magenta）'],['장나영!','張那用　jang na-young（Hina）'],['이시연!','以西用　lee si-yeon（Siyeon）']];
+const Q4=[[0,1],[1,1],[2,1],[3,1]],QW=(n,when)=>at(n,1,'Q! W! E! R!','kyu, deo-beul-yu, i, al',Q4,when);
+const oi10=(n,when)=>[0,1,2,3,4,5,6,7].map(i=>at(n+i,1,'어이!','eo-i',i%4===3?[[0,1],[2,1]]:[[0,1]],i?'':when));
+const roar=(n,k,when)=>Array.from({length:k},(_,i)=>at(n+i,1,'와아아아!','歡呼',[[1,1],[3,1]],i?'':when));
+/* w(秒, 韓文, 空耳, 種類, 長度, 打點)：秒數可給陣列，代表同一句出現多次 */
+const w=(T,text,z,k=1,len=0,hits)=>[].concat(T).map(t=>{const n=(text.match(/[가-힣]/g)||[]).length,L=len||Math.max(1.1,n*.27);return{T:t,E:t+L,text,z,sub:'',hits:(hits||(n>=4||L>1.6?[0,2]:[0])).map(h=>[h,k])}});
+const cheer=(a,b,when)=>[{T:a,E:b,text:'와아아아!',z:'哇啊啊啊！',sub:'歡呼',hits:Array.from({length:Math.min(12,Math.round((b-a)/.85))},(_,i)=>[i*2,1])}];
+const oiTill=(a,b,bar)=>Array.from({length:Math.round((b-a)/bar)},(_,i)=>({T:a+i*bar,E:a+(i+1)*bar,text:'어이!',z:'喔伊！',sub:'',hits:[[0,1],[2,1]]}));
+const n2=n=>[at(n,1,'홍지혜! 이아희!','洪紀嘿！以阿伊！　Chodan、Magenta',[[0,1],[2,1]]),at(n+1,1,'장나영! 이시연!','張那用！以西用！　Hina、Siyeon',[[0,1],[2,1]])];
+const STAR='빛나는 별처럼',STZ='皮那能 剖救龍',STAR2='저 빛나는 별처럼',STZ2='臭 皮那能 剖救龍',AH=T=>w(T,'아! 아! 아!','啊～ 啊～ 啊～',2,3.7,[0,2,4]);
+const CNT='One! Two! Q! W! E! R!',CNZ='萬！兔！Q！W！E！R！';
+const CHEER={
+ tbh:[at(-2,2,CNT,CNZ+'　開場倒數，直接一起喊',[]),...oi10(0),at(14,2,'한 번 더 고민 중','漢 崩 都 扣敏 中　',[[0,2],[2,2]]),at(22,2,'못했어','某貼手　',[[2,2]]),at(24,2,'아, 아, 아직은','啊、啊、啊幾根　',[[0,2],[1,2],[2,2]]),at(28,2,'소용돌이쳐','手永偷力球　',[[0,2],[2,2]]),at(48,1,'어쩌니','喔就你　',[[0,2],[2,2]]),...roar(49,7),
+  at(65,1,'숙였다','素夠大　',[[0,2]]),at(66,2,'아, 아, 아직도','啊、啊、啊幾豆　',[[0,2],[1,2],[2,2]]),at(70,2,'소용돌이쳐','手永偷力球　',[[0,2],[2,2]]),at(102,1,'좋아해!','秋啊嘿！　',[[0,1],[2,1]]),at(119,1,'좋아해!','秋啊嘿！　',[[2,1]]),...oi10(120)],
+ dear:[...NAMES.map((x,i)=>at(2+i,1,x[0],x[1]+'，再拍兩下',[[0,1],[2,0],[3,0]])),at(6,1,'눈물참기','怒目 唱ㄎㄧ　',[[0,1],[2,1]]),at(7,1,'QWER!','Q 都逼 阿！　큐떱이알，QWER 連讀',Q4),...[0,1,2,3,4,5].map(i=>at(50+i,1,'어이!','喔伊！　共 12 次',[[0,1],[2,1]])),...NAMES.map((x,i)=>at(132+i,1,x[0],x[1]+'，再拍兩下',[[0,1],[2,0],[3,0]])),at(136,1,'눈물참기','怒目 唱ㄎㄧ　',[[0,1],[2,1]]),at(137,1,'QWER!','Q 都逼 阿！　큐떱이알，QWER 連讀',Q4),
+  ...w(37,'세상이','誰上衣',2),...w(40,'여전히','油就尼',2),...w([48.1,116.7],'눈물','怒目',2),...w([59.6,128.2],'비가','皮咖',2),...w(94.2,'말해줘','馬黑酒',2),...w(97.1,'도와줘','偷我酒',2),...w(174.2,'이젠 잘 지낼게요','以間 柴 寄內給油',2,3.2)],
+ malguem:[...w(.8,'어쩌다 고작…','喔就打 狗假 可 馬恩都 某 搶購',2,4.6,[4,6,8,10]),...w(5.5,'멍청하게…','萌窮哈給 塔 東就能幾',2,3.6,[0,2,4,6]),...n2(6),...n2(8),QW(13),...w(41.9,'안아줘','啊那酒',2),...w(43.2,'알아줘','啊拉酒',2),...w([53.3,108.4],'간직했다','刊幾K打',2),...w([62.1,117.1],'어쩌다','喔就打',2),...w([69.5,124.6,166.4],'꾹꾹','故故',2),...w([74.8,130.3,159.3],'그러다','可肉打',2),
+  ...w(87.6,'내일은 맑음','内異能 麥根',2,2.2),...w(95.6,'걱정 마','扣囧 馬',2),...w(96.8,'안아줘','啊那酒',2),...w(98.3,'사랑해줘','沙郎嘿九',2),...w(147.4,'넌!','難！'),...w(153.4,'툭툭','吐吐',2),...w(171.8,'내 이름 맑음','内 意冷 麥根',2)],
+ discord:[...roar(0,4),...n2(4),at(6,1,'디스코드 화이팅!','第四扣的 話一挺！　',[[0,1],[2,1]]),QW(7),at(15,1,'멋지잖아','某技加拿　',[[0,1],[2,1]]),at(20,1,'취향은 존중해','去樣恩 均中嘿　',[[0,1],[2,1]]),at(23,1,'쉽지 않을걸','續集 阿能勾　',[[0,1],[2,1]]),at(25,1,'선 상의 아리아','松 商一 阿里阿　',[[0,1],[2,1]]),at(33,1,'나야 나야 나','拿呀 拿呀 拿　',[[0,1],[1,1],[2,1]]),at(37,1,'나야 나야 나','拿呀 拿呀 拿　',[[0,1],[1,1],[2,1]]),at(39,1,'들어줘 나의','特羅就 那夜　',[[0,1],[2,1]]),
+  at(52,1,'겸손은 어려워','扣搜能 喔留我　',[[0,1],[2,1]]),at(55,1,'쉽지 않을걸','續繼 阿能勾　',[[0,1],[2,1]]),at(57,1,'선 상의 아리아','松 商一 阿里阿　',[[0,1],[2,1]]),at(70,1,'말해!','罵勒　',[[2,1]]),...roar(71,3),at(82,1,'We are! We are!','威阿！威阿！　',[[0,1],[2,1]]),at(86,1,'We are! We are!','威阿！威阿！　',[[0,1],[2,1]]),at(89,1,'들어줘 나의','特羅就 那夜　',[[0,1],[2,1]])],
+ diary:[19,31,51].map(n=>at(n,1,'요~ 네?','有 內　',[[0,1],[2,1]])).concat([35,80,84].map(n=>at(n,1,'죠~ 네?','九 內　',[[0,1],[2,1]]))),
+ harmony:[...w([75.7,127.5,179.3],STAR,STZ,2),...w([82,185.5,197.5],STAR2,STZ2,2,1.2),...AH([76.9,83,180.4,186.7,192.1,198.7])],
+ ceremony:[...w(.06,CNT,CNZ,1,2.9,[0,2,4,5,6,7]),...NAMES.flatMap((x,i)=>w(4.2+i*1.463,x[0],x[1].split('　')[0]+'！',1,1.46,[0,2])),...w(10.1,'다라라~','達啦啦～',2,3,[0,2,4]),...w(13.4,'세레머니','誰雷魔尼',1,1.3),...w(17.2,'억지','喔記'),...w(34,'백팔십도 다','北怕席豆 大'),...w(43.6,'두고 봐','吐夠 把'),...w([47.9,118.2],'어이!','喔伊！'),...w([66.2,136.5],'거라구','狗啦古'),...w(104.2,'이제부터 다','以借不投 大'),...w(113.9,'지켜봐','既扣 把'),...cheer(155.8,157.9),...w(173.9,'수 있었다구','以受大古')],
+ g9jb:[...w([51,112.6],'이제부터 시작이야','以結布脫 細架以呀',1,2.3),...w([66,127],'팡!','胖！'),...w([75.5,80.7,179.5,184.8,190.2,195.4],'지구!','寄谷！'),...w([76.8,82,180.8,186.1,191.5,196.7],'정복!','窮補！'),...w(146.5,'기타!','寄踏！'),...w(155.5,'지구 정복이다!','寄谷 窮補一打！',1,1.8)],
+ ferris:[...w([24.7,36.1,94.4],'오에 오오오','喔欸 喔喔喔',1,1.8),...w(51.3,'고마워','古媽窩',2),...w([76.9,79.8,82.9,181.8,184.6,187.6,193.5,196.3,199.1,205.2,208.2,210.9],'우오 우오우오','嗚喔 嗚喔嗚喔',2,2.8,[0,2,4]),...w(121,'반짝여','搬家夠',2),...w(156.3,'내 손을 잡아','內 松日 假吧',2,1.8),...w(214.4,'널 기다리고 있어','肉 七大裡夠 一手',2,2.6)],
+ fakeidol:[...w(10.5,'인데','印跌'),...w([42,47.4,100.1,105.4,135.1,140.4],'하 하하 하하 하 OK!','哈 哈哈 哈哈 哈 OK！',1,2.3,[0,1,2,3,5]),...w(58.2,'하! OK! HEY!','哈！OK！嘿！',1,3.6,[0,4,8]),...w(62,CNT,CNZ,1,2.5,[0,2,3,4,5,6]),...[64.7,67.4,70.3].flatMap(t=>cheer(t,t+1.6)),...w(74.1,'잘~ 들어보세요','柴～ 得肉剖誰油',1,1.6),...cheer(113.8,122),...w(148.5,'하! OK!','哈！OK！',1,3.4,[0,4]),...w(152.1,'하! 하! 하! 하! 하! 하!','哈！×6',1,4.4,[0,2,4,6,8,10])],
+ rebound:[...[1,2,3,4,5,6,7,8].map(n=>at(n,1,'어이!','喔伊！　',[[0,1],[2,1]])),...oiTill(79.7,89.1,1.3333),...cheer(145,153),...oiTill(199,204.3,1.3333),...cheer(204.4,210)],
+ behappy:[...w(21.9,'시작이 좋아','系假以 秋哇',1,1.5),...w(32.6,'You!','YOU！'),...w(75,'휴! 다행이야','呼！大嘿以呀',1,1.6),...w(85.9,'Yeah!','耶！'),...w(124.1,'모두 모두 행복해져라','末賭 末賭 嘿剖給酒啦',1,3.6)],
+ overdrive:[...w([16.9,19.8],'오!','喔！'),...w([22.6,25.4,80.2,82.8],'우오오','嗚喔喔',1,1.2),...w([31.8,89.5],"Can't you hear?",'',1,1.6),...w([43.5,101],'Ready!',''),...w([44.4,55.2,101.9,112.9],'부숴!','普秀！'),...w([46.9,57.9,104.5,115.6],'외쳐!','位醜！'),...w([66.2,68.8],'우우우우~','嗚嗚嗚嗚～',2,2.3,[0,2,4]),...cheer(132.7,136.4),...w([136.6,139.4],'We never give up','',1,2.4,[0,2,4]),...w(141.7,'Shout out, we go up','',1,3,[0,2,4,6]),...oiTill(145.9,168,1.3714)],
+ dday:[...w([54.2,116.2,151.7],'QWER!','Q 都逼 阿！',1,1.3,[0,1]),...w([58.4,62.9,156.2,160.7],'워어어어 어어어어','窩喔喔喔 喔喔喔喔',2,4,[0,2,4,6])],
+ soda:[...w(6.7,'같은 너','尬疼 no'),...w(17.9,'찌릿','激勵'),...w([47.7,99.5],'터질 것 같아','透肌 夠 尬踏',1,1.6),...w([66.9,70.2,122.8,126.3],'보글보글','波各 波各'),...w(79.1,'홀랑','後狼'),...w(82.4,'혼란','婚藍'),...w(86.4,'몽땅','夢當'),...w(89.8,'빨랑','拜狼'),...w(159.7,'내 Type','內 太醫')],
+ freedumb:[...w(23.3,'오오 오오','喔喔 喔喔',1,1.4),...w(28.7,"오늘부터 다 Let's go","喔日不偷 打 Let go！",1,2.2),...w([34.6,82.4],"여기 붙어라 Let's go","有以 不偷啦 Let's go 哈！",1,2.4),...w([64,148.7,154.9],'외쳐 자유선언!','為醜 加玉松喔！',1,1.4),...w([65.4,150.1],'Shout it louder!','',1,1.5)],
+ love:[...w([40.35,41.25,43.8,44.6,53.4,54.4,59.9,60.8,104.7,105.6,110.9,111.8,136.9,137.7],'어이!','喔伊！',1,.8),...cheer(128.9,130.6)],
+ hash:[...w([42.9,102.8],'내 맘대로','內 馬得肉'),...w(50,'I love myself!','',1,2),...w([55.7,144.9],'어때 어때','蚵爹 蚵爹'),...w(116.8,'사랑받고 싶단 말야!','沙朗爸夠 細大 馬力雅！',1,2.1),...w(131.1,'Tap me, tap me','',1,1.8),...w(139.8,'꼭대기로!','夠對七肉！',1,1.3)],
+};
+const LIST=SONGS;
+/* 成員：應援時喊的是本名 */
+const MEM=[['홍지혜','Chodan','鼓','q'],['이아희','Magenta','貝斯','m'],['장나영','Hina','吉他','b'],['이시연','Siyeon','主唱','g']];
+/* 練習用的其他影片：[名稱, 影片, 歌曲在影片裡從第幾秒開始] */
+const VER={tbh:[['官方應援教學','rzs9L-P-UV8',0]],malguem:[['官方應援教學','egR0PFeT2gw',187.5]],dear:[['官方應援教學','6nLIeAkjb_E',63.8]],ceremony:[['官方應援教學','vqfSealefyQ',14]]};
+const vers=s=>[...(VER[s.id]||[]),['官方音源',s.yt,0]];
+const OFFICIAL=new Set(['tbh','malguem','dear','ceremony']);
+/* 中文意思 */
+const ZH={'One! Two! Q! W! E! R!':'一！二！Q！W！E！R！','어이!':'嘿！','와아아아!':'盡情歡呼','한 번 더 고민 중':'又再煩惱一次','못했어':'沒能做到','아, 아, 아직은':'還、還、還沒','아, 아, 아직도':'到、到、到現在還是','소용돌이쳐':'天旋地轉','어쩌니':'怎麼辦','숙였다':'低下了頭','좋아해!':'喜歡你！','홍지혜!':'Chodan 本名','이아희!':'Magenta 本名','장나영!':'Hina 本名','이시연!':'Siyeon 本名','홍지혜! 이아희!':'Chodan、Magenta 本名','장나영! 이시연!':'Hina、Siyeon 本名','눈물참기':'忍住眼淚（歌名）','QWER!':'團名','Q! W! E! R!':'團名，一個字一個字喊','세상이':'世界','여전히':'依然','눈물':'眼淚','비가':'雨','말해줘':'告訴我','도와줘':'幫幫我','이젠 잘 지낼게요':'現在起我會好好過','어쩌다 고작…':'怎麼就連那點…','멍청하게…':'傻傻地…','안아줘':'抱抱我','알아줘':'懂我','간직했다':'珍藏起來了','어쩌다':'怎麼會','꾹꾹':'用力（忍住）','그러다':'就這樣','내일은 맑음':'明天是晴天','걱정 마':'別擔心','사랑해줘':'愛我吧','넌!':'你！','툭툭':'輕輕（拍掉）','내 이름 맑음':'我的名字是晴朗（歌名）','디스코드 화이팅!':'Discord 加油！','멋지잖아':'很帥吧','취향은 존중해':'尊重你的喜好','쉽지 않을걸':'沒那麼容易喔','선 상의 아리아':'弦上的詠嘆調','나야 나야 나':'是我、就是我','들어줘 나의':'請聽我的','겸손은 어려워':'謙虛好難','말해!':'說吧！','We are! We are!':'我們是！我們是！','요~ 네?':'……喔，好嗎？','죠~ 네?':'……對吧？','빛나는 별처럼':'像閃耀的星星','저 빛나는 별처럼':'像那閃耀的星星','아! 아! 아!':'和聲','다라라~':'跟著哼','세레머니':'慶祝（歌名）','억지':'硬撐','백팔십도 다':'全部一百八十度','두고 봐':'等著瞧','거라구':'（會飛起來）的啦','이제부터 다':'從現在起全部','지켜봐':'看好了','수 있었다구':'我做得到的','이제부터 시작이야':'現在才要開始','팡!':'砰！','지구!':'地球！','정복!':'征服！','기타!':'吉他！','지구 정복이다!':'征服地球！','오에 오오오':'和聲','고마워':'謝謝','우오 우오우오':'和聲','반짝여':'閃閃發亮','내 손을 잡아':'握住我的手','널 기다리고 있어':'我正等著你','인데':'（我們是 QWER）喔','하 하하 하하 하 OK!':'最後的 OK 要喊大聲','하! OK! HEY!':'短促有力地喊','하! OK!':'短促有力地喊','하! 하! 하! 하! 하! 하!':'連喊六下','잘~ 들어보세요':'請仔細聽好','시작이 좋아':'一開始就很順','You!':'你！','휴! 다행이야':'呼！太好了','Yeah!':'耶！','모두 모두 행복해져라':'大家都要幸福','오!':'喔！','우오오':'和聲',"Can't you hear?":'聽不見嗎？','Ready!':'準備好了！','부숴!':'打碎它！','외쳐!':'大聲喊！','우우우우~':'和聲','We never give up':'我們絕不放棄','Shout out, we go up':'喊出來，我們往上衝','워어어어 어어어어':'和聲','같은 너':'像（SODA）一樣的你','찌릿':'像觸電','터질 것 같아':'快要爆開了','보글보글':'咕嚕咕嚕','홀랑':'整個（陷進去）','혼란':'一片混亂','몽땅':'全部','빨랑':'快點','내 Type':'我的菜','오오 오오':'和聲',"오늘부터 다 Let's go":'從今天起，全部出發',"여기 붙어라 Let's go":'要玩的來這裡，出發','외쳐 자유선언!':'喊出自由宣言！','Shout it louder!':'喊得更大聲！','내 맘대로':'隨我高興','I love myself!':'我愛我自己！','어때 어때':'怎麼樣、怎麼樣','사랑받고 싶단 말야!':'人家想被愛嘛！','Tap me, tap me':'點我、點我','꼭대기로!':'到最頂端！'};
+/* 說明文字裡用全形空格隔開的第一段是空耳，沒有的查這張表 */
+const KO={'어이!':'喔伊！','Q! W! E! R!':'Q！W！E！R！','와아아아!':'哇啊啊啊！','Hey!':'嘿！'};
+const L1='g kk n d tt r m b pp s ss  j jj ch k t p h'.split(' '),L2='a ae ya yae eo e yeo ye o wa wae oe yo u wo we wi yu eu ui i'.split(' '),L3=[''].concat('k k k n n n t l k m l l l p l m p p t t ng t t k t p t'.split(' '));
+const roman=t=>t.replace(/[가-힣]+/g,m=>[...m].map(c=>{const n=c.charCodeAt()-44032;return L1[n/588|0]+L2[(n%588)/28|0]+L3[n%28]}).join('-'));
+const split=(text,sub,z)=>{let e=z,r=sub;if(z===undefined){const i=sub.indexOf('　');[e,r]=i>0?[sub.slice(0,i),sub.slice(i+1)]:[KO[text]||'',sub]}return[e,[/[가-힣]/.test(text)&&!/^와아/.test(text)&&!/[a-z]-[a-z]/.test(r)?roman(text):'',r].filter(Boolean).join('　')]};
+
+const KEY='qwer-cheer-v1';
+let save={set:{off:0,hit:35},ok:{}};
+try{const o=JSON.parse(localStorage.getItem(KEY));if(o)save={...save,...o,set:{...save.set,...o.set}}}catch{}
+const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(save))}catch{}};
+const nud=(s,i)=>save.nud?.[s.id]?.[i]||0;
+const isOk=(s,x)=>!!save.ok?.[s.id]?.[x.ids[0]];
+/* 每一句的起訖秒數。知道起拍的歌會貼齊最近的拍子 */
+function words(s){
+  const b=s.bpm?60/s.bpm:0,o=s.first,snap=x=>o===null||!b?x:o+Math.round((x-o)/b)*b;
+  return CHEER[s.id].map((w,i)=>{const d=nud(s,i),abs=w.T!==undefined;return{i,text:w.text,sub:w.sub,z:w.z,t:(abs?snap(w.T):o+w.n*4*b)+d,e:(abs?snap(w.E):o+(w.n+w.len)*4*b)+d}}).sort((x,y)=>x.t-y.t)}
+
+/* ---------- 音效 ---------- */
+let AC,hits,demo;
+function audio(){if(!AC){AC=new (window.AudioContext||window.webkitAudioContext)({latencyHint:'interactive'});hits=AC.createGain();hits.connect(AC.destination)}hits.gain.value=(save.set.hit/100)**2;AC.resume();return AC}
+function blip(k){const at=AC.currentTime,o=AC.createOscillator(),a=AC.createGain();o.type='square';o.frequency.value=[1500,900,1200][k];a.gain.setValueAtTime(.5,at);a.gain.exponentialRampToValueAtTime(.001,at+.05);o.connect(a);a.connect(hits);o.start(at);o.stop(at+.05)}
+function jam(l){ // 首頁鍵帽：按了就出聲
+  audio();if(!demo){const sr=AC.sampleRate;demo=[0,1,2,3].map(k=>{const n=sr*.5|0,b=AC.createBuffer(1,n,sr),d=b.getChannelData(0);let p=0,y=0,q=[0,0,0];for(let i=0;i<n;i++){const x=i/sr;let v;
+    if(k===0){p+=(48+140*Math.exp(-x*30))/sr;v=.9*Math.sin(6.283*p)*Math.exp(-x*11)+(Math.random()*2-1)*.35*Math.exp(-x*22)}
+    else if(k===1){p=(p+82.4/sr)%1;y+=.09*(2*p-1-y);v=y*1.1*Math.exp(-x*3)}
+    else if(k===2){v=0;[164.8,246.9,329.6].forEach((f,j)=>{q[j]=(q[j]+f/sr)%1;v+=2*q[j]-1});y+=.3*(Math.tanh(v*2)*.4-y);v=y*Math.exp(-x*4)}
+    else{p=(p+(659.3+6*Math.sin(x*36))/sr)%1;y+=.35*((p<.4?.5:-.4)-y);v=y*Math.exp(-x*2.5)}d[i]=v*(1-i/n)*.7}return b})}
+  const o=AC.createBufferSource();o.buffer=demo[l];o.connect(AC.destination);o.start();const c=document.querySelectorAll('.ped')[l],M=MEM[l],nm=NAMES[l];$('call').innerHTML=`<p>${M[1]} 的應援</p><b lang="ko">${nm[0]}</b><strong>${nm[1].split('　')[0]}！</strong>`;c.classList.add('on');setTimeout(()=>c.classList.remove('on'),150)}
+document.querySelectorAll('.ped').forEach((c,l)=>{c.onpointerdown=()=>jam(l);c.onclick=e=>{if(e.detail===0)jam(l)}});
+
+/* ---------- 畫面 ---------- */
+let cur=0,screen='home';
+const fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+function go(s){if(s!=='prac')closePrac();for(const x of ['home','select','prac'])$(x).hidden=x!==s;screen=s;if(s==='select')drawList();const h=s==='home'?'':s==='select'?'#songs':'#practice-'+LIST[cur].id;if(location.hash!==h)history.replaceState(null,'',h||location.pathname)}
+function drawList(){$('list').innerHTML=LIST.map((s,i)=>{const it=pItems(s),n=it.filter(x=>isOk(s,x)).length;return `<li><button data-i="${i}"><i>${i+1}.</i><div><span>${s.name}</span>${OFFICIAL.has(s.id)?'<em>官方應援</em>':'<em class=fan>粉絲應援</em>'}<small>${s.kr}</small></div><b class="${n===it.length?'all':''}">${n===it.length?'全會了':n?`${n}／${it.length} 句`:it.length+' 句'}</b></button></li>`}).join('');
+  $('list').querySelectorAll('button').forEach(b=>b.onclick=()=>openPrac(LIST[+b.dataset.i].id))}
+const busy=t=>{$('busy').hidden=!t;$('busyT').textContent=t||''};$('busyOk').onclick=()=>busy();
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));$('toSelect').onclick=()=>go('select');
+document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>{$(b.dataset.open).hidden=false;$('copyData').textContent='複製校正資料';$('forget').textContent=`清除〈${LIST[cur].name}〉的校正和「會喊了」`;$('forget').hidden=screen!=='prac';$(b.dataset.open).querySelector('[data-close]').focus()});
+const closeDlg=()=>{document.querySelectorAll('.dlg').forEach(d=>d.hidden=true);if(screen==='select')drawList()};document.querySelectorAll('[data-close]').forEach(b=>b.onclick=closeDlg);
+const offText=()=>{const v=save.set.off;$('offV').textContent=(v>0?'+':'')+v+' 毫秒'};
+for(const k of ['hit','off']){$(k).value=save.set[k];$(k).oninput=e=>{save.set[k]=+e.target.value;store();if(k==='hit'){audio();blip(0)}offText()}}offText();
+$('copyData').onclick=async()=>{const o=[...new Set([...Object.keys(save.nud||{}),...Object.keys(save.vo||{})])].map(id=>({id,nud:save.nud?.[id],vo:save.vo?.[id]}));if(!o.length)return $('copyData').textContent='還沒有校正資料';try{await navigator.clipboard.writeText(JSON.stringify(o));$('copyData').textContent=`已複製 ${o.length} 首`}catch{$('copyData').textContent='瀏覽器不允許複製'}};
+$('forget').onclick=()=>{const s=LIST[cur];for(const k of ['nud','vo','ok'])if(save[k])delete save[k][s.id];store();openPrac(s.id);$('forget').textContent='已清除'};
+
+/* ---------- YouTube 播放器 ---------- */
+let ytApi=null;
+function loadYT(){return ytApi||=new Promise((ok,no)=>{if(window.YT?.Player)return ok();window.onYouTubeIframeAPIReady=ok;const e=document.createElement('script');e.src='https://www.youtube.com/iframe_api';e.onerror=()=>{ytApi=null;no()};document.head.append(e);setTimeout(()=>{if(!window.YT?.Player){ytApi=null;no()}},12000)})}
+/* ---------- 鍵盤 ---------- */
+addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey)return;const dlg=document.querySelector('.dlg:not([hidden])');
+  if(screen==='prac'&&!dlg&&!e.repeat){const m={Space:()=>$('pGo').click(),ArrowLeft:()=>$('pP').click(),ArrowRight:()=>$('pN').click()}[e.code];if(m&&!(e.code==='Space'&&e.target.closest?.('button'))){e.preventDefault();m();return}}
+  if(e.key==='Escape')return closeDlg();const l=['KeyQ','KeyW','KeyE','KeyR'].indexOf(e.code);if(screen==='home'&&!dlg&&l>=0&&!e.repeat)return jam(l);
+});
+
+/* ---------- 逐句練習 ---------- */
+let P=null,PP=null,pvFor='';const PY={raw:-1,v:0,p:0,on:false};
+const pset=()=>({ko:true,ear:true,rom:false,zh:true,cue:true,loop:false,rate:1,...save.prac});
+function pItems(s){ // 連續重複的同一句（如 어이! ×10）合成一項
+  const out=[];
+  for(const x of words(s)){const l=out.at(-1);if(l&&l.text===x.text&&x.t-l.e<.3){l.e=x.e;l.ids.push(x.i)}else out.push({text:x.text,sub:x.sub,z:x.z,t:Math.max(0,x.t),e:x.e,ids:[x.i]})}return out}
+function openPrac(id){
+  const i=LIST.findIndex(s=>s.id===id);if(i<0)return go('select');
+  cur=i;const s=LIST[i];if(!P||P.s!==s){closePrac();P={s,v:0,at:0,run:false,cued:0}}P.items=pItems(s);P.at=Math.min(P.at,P.items.length-1);
+  go('prac');$('prac').scrollTop=0;$('pT').textContent=s.name;$('pBy').textContent=(OFFICIAL.has(id)?'官方應援':'粉絲整理的應援')+`，共 ${P.items.length} 句`;
+  $('pL').innerHTML=P.items.map((x,k)=>`<li><button data-k="${k}"><i>${fmt(Math.floor(x.t))}</i><div><b lang="ko">${x.text}</b><span>${split(x.text,x.sub,x.z)[0]}</span></div></button></li>`).join('');
+  $('pL').querySelectorAll('button').forEach(b=>b.onclick=()=>jump(+b.dataset.k,true));drawVer();if(!PP||pvFor!==pk())$('pGo').textContent='開始練習';pTog();card()}
+function drawVer(){const V=vers(P.s);$('vs').hidden=V.length<2;$('vs').innerHTML=V.map((v,i)=>`<button data-v="${i}" aria-pressed="${i===P.v}">${v[0]}</button>`).join('');
+  $('vs').querySelectorAll('button').forEach(b=>b.onclick=()=>{const on=PY.on;if(+b.dataset.v===P.v)return;PY.on=false;P.v=+b.dataset.v;P.run=false;P.cued=0;drawVer();card();$('pGo').textContent='開始練習';if(on)pPlay();else if(PP){try{PP.stopVideo()}catch{}pvFor=''}});
+  $('nH').textContent=isG()?'教學影片如果整支都偏早或偏晚，在這裡一起調。':'如果提示和歌對不上，在這裡調這一句。'}
+const isG=()=>P.v<vers(P.s).length-1;
+function closePrac(){PY.on=false;if(PP)try{PP.stopVideo()}catch{}P=null}
+function pTog(){const o=pset();document.querySelectorAll('[data-p]').forEach(b=>b.setAttribute('aria-pressed',!!o[b.dataset.p]));$('cK').hidden=!o.ko;$('cE').hidden=!o.ear;$('cR').hidden=!o.rom;$('cM').hidden=!o.zh;$('spd').textContent=o.rate+' 倍速'}
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{const o=pset(),k=b.dataset.p;o[k]=!o[k];if(!o.ko&&!o.ear&&!o.rom)o.ko=true;save.prac=o;store();pTog();});
+$('spd').onclick=()=>{const o=pset();o.rate={1:.75,.75:.5,.5:1}[o.rate]||1;save.prac=o;store();pTog();if(PP)try{PP.setPlaybackRate(o.rate)}catch{}};
+$('shr').onclick=async()=>{try{await navigator.clipboard.writeText(location.origin+location.pathname+'#practice-'+P.s.id);$('shr').textContent='已複製連結'}catch{$('shr').textContent='請複製網址列'}setTimeout(()=>$('shr').textContent='分享',1800)};
+function card(){const x=P.items[P.at],[z,r]=split(x.text,x.sub,x.z),n=x.ids.length;
+  $('cN').textContent=`第 ${P.at+1}／${P.items.length} 句　${fmt(Math.floor(x.t))}`+(x.text==='어이!'&&n>1?`　連續喊`:'');$('cK').textContent=x.text;const ms=MEM.filter(m=>x.text.includes(m[0]));$('cW').hidden=!ms.length;$('cW').innerHTML=ms.map(m=>`<span style="background:var(--${m[3]})">${m[1]} ${m[2]}</span>`).join('');$('pOk').setAttribute('aria-pressed',isOk(P.s,x));$('cE').textContent=z;$('cR').textContent=/[가-힣]/.test(x.text)?roman(x.text):'';$('cM').textContent=ZH[x.text]||'';
+  const d=isG()?save.vo?.[P.s.id]||0:nud(P.s,x.ids[0]),q=P.items[P.at+1];$('cT').textContent='';$('cX').innerHTML=q?`下一句 <b lang="ko">${q.text}</b> ${split(q.text,q.sub,q.z)[0]}`:'這是最後一句';$('nV').textContent=d?(d>0?'+':'')+d.toFixed(1)+' 秒':'未調整';
+  $('pL').querySelectorAll('button').forEach((b,k)=>{b.setAttribute('aria-current',k===P.at);b.classList.toggle('ok',isOk(P.s,P.items[k]))});const li=$('pL').children[P.at],L=$('pL');if(L.scrollHeight>L.clientHeight+4)L.scrollTop=li.offsetTop-L.offsetTop-L.clientHeight/3}
+const pk=()=>P.s.id+'/'+P.v,voff=()=>vers(P.s)[P.v][2]+(P.v<vers(P.s).length-1?save.vo?.[P.s.id]||0:0);
+const lead=()=>{const b=60/(P.s.bpm||120);return b<.5?b*2:b};
+function pclock(){const p=performance.now()/1000,raw=PP.getCurrentTime(),r=pset().rate;if(PY.on)PY.v+=(p-PY.p)*r;PY.p=p;if(raw!==PY.raw){PY.raw=raw;const e=raw-PY.v;PY.v+=Math.abs(e)>.25||!PY.on?e:e*.12}return PY.v-voff()-save.set.off/1000}
+function seek(){const x=P.items[P.at],t=Math.max(0,x.t-lead()*3-.6);P.cued=0;P.hold=performance.now()+700;const T=t+voff();PP.seekTo(T,true);PY.v=T;PY.raw=-1;PP.playVideo()}
+function jump(k,play){P.at=(k+P.items.length)%P.items.length;P.cued=0;card();if(PP&&pvFor===pk()&&(play||PY.on))seek();else if(play)pPlay()}
+async function pPlay(){
+  audio();if(!/^https?:$/.test(location.protocol))return busy('YouTube 歌曲要把網頁放上網站才能播放，直接開檔案不行。');
+  if(PP&&pvFor===pk()){if(PY.on)return PP.pauseVideo();return P.run?PP.playVideo():seek()}
+  const me=P;$('pGo').textContent='影片載入中…';try{await loadYT()}catch{$('pGo').textContent='開始練習';return busy('連不上 YouTube 播放器。請檢查網路或擋廣告的外掛。')}
+  if(P!==me)return;const key=pk(),vid=vers(me.s)[me.v][1];pvFor=key;const st=()=>Math.max(0,P.items[P.at].t-lead()*3-.6)+voff();
+  if(PP){PP.loadVideoById({videoId:vid,startSeconds:st()});return}
+  const box=document.createElement('div');$('pv').replaceChildren(box);
+  PP=new YT.Player(box,{width:'100%',height:'100%',videoId:vid,playerVars:{playsinline:1,rel:0,start:Math.floor(st()),origin:location.origin},events:{onReady:e=>{if(!P)return;if(pk()!==key){pvFor='';$('pGo').textContent='開始練習';return}e.target.playVideo()},onStateChange:pState,onError:e=>{pvFor='';$('pGo').textContent='開始練習';busy('YouTube 播放失敗（代碼 '+e.data+'），請再試一次。')}}})}
+function pState(e){if(!P)return;const on=e.data===1;if(on){PY.raw=-1;PY.p=performance.now()/1000;PY.v=PP.getCurrentTime();if(!P.run&&pset().rate!==1)try{PP.setPlaybackRate(pset().rate)}catch{}const first=!P.run;P.run=true;if(first&&Math.abs(PY.v-voff()-Math.max(0,P.items[P.at].t-lead()*3-.6))>2)seek();if(document.activeElement?.tagName==='IFRAME'){document.activeElement.blur();focus()}}PY.on=on;$('pGo').textContent=on?'暫停':e.data===3?'影片載入中…':P.run?'繼續練習':'開始練習'}
+$('pGo').onclick=pPlay;$('pP').onclick=()=>jump(P.at-1);$('pN').onclick=()=>jump(P.at+1);
+$('pOk').onclick=()=>{const s=P.s,k=P.items[P.at].ids[0],m={...save.ok?.[s.id]};if(m[k])delete m[k];else m[k]=1;save.ok={...save.ok,[s.id]:m};store();card()};
+function nudge(d){if(isG()){save.vo={...save.vo,[P.s.id]:Math.round(((save.vo?.[P.s.id]||0)+d)*10)/10};store();P.cued=0;return card()}
+  const s=P.s,x=P.items[P.at],m={...save.nud?.[s.id]};for(const i of x.ids){const v=Math.round((nud(s,i)+d)*10)/10;if(v)m[i]=v;else delete m[i]}save.nud={...save.nud,[s.id]:m};store();const id=x.ids[0];P.items=pItems(s);P.at=Math.max(0,P.items.findIndex(y=>y.ids.includes(id)));P.cued=0;$('pL').querySelectorAll('i').forEach((el,k)=>{if(P.items[k])el.textContent=fmt(Math.floor(P.items[k].t))});card()}
+$('nE').onclick=()=>nudge(-.1);$('nL').onclick=()=>nudge(.1);
+function pFrame(){
+  if(!P||!P.run||!PY.on||!PP)return;const t=pclock(),o=pset(),L=lead();let x=P.items[P.at];if(performance.now()<(P.hold||0)&&t>x.e)return;
+  if(o.loop){if(t>x.e+.8)return seek()}
+  else{let k=P.at;if(t<x.t-L*3-1.5){k=P.items.findIndex(y=>t<y.e+.25);if(k<0)k=P.at}else while(k<P.items.length-1&&t>=Math.min(P.items[k].e+.25,P.items[k+1].t-.15))k++;if(k!==P.at){P.at=k;P.cued=0;card();x=P.items[k]}}
+  const left=x.t-t,prev=P.items[P.at-1],n=left<=0?3:left<L?3:left<2*L?2:left<3*L?1:0;
+  if(n>P.cued&&left>0){P.cued=n;if(o.cue&&!(prev&&!o.loop&&x.t-(4-n)*L<prev.e-.1))blip(0)}
+  $('cT').textContent=left>0?`還有 ${left.toFixed(1)} 秒`:t<x.e?'現在喊！':'';$('pc').className='pc'+(left<=.05&&t<x.e?' on':left>0?' wait':'');document.querySelectorAll('.dots i').forEach((d,i)=>d.className=left>0&&i<n||left<=0&&t<x.e?'on':'')}
+const route=()=>{const h=location.hash.slice(1);if(h.startsWith('practice-'))openPrac(h.slice(9));else if(h==='songs')go('select')};addEventListener('hashchange',route);
+
+function frame(){requestAnimationFrame(frame);if(screen==='prac')pFrame()}
+route();requestAnimationFrame(frame);
+}
+</script>
+</body>
+</html>
