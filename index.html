@@ -50,7 +50,7 @@ main{height:100%;position:relative}.scr{position:absolute;inset:0;overflow-y:aut
       <button class="ped p2" aria-label="E，Hina，吉他"><div class="kn"><i style="--r:10deg"></i><i style="--r:120deg"></i></div><div class="led"></div><b>E</b><span>Hina<br>吉他</span><div class="sw"></div></button>
       <button class="ped p3" aria-label="R，Siyeon，主唱"><div class="kn"><i style="--r:-110deg"></i><i style="--r:50deg"></i></div><div class="led"></div><b>R</b><span>Siyeon<br>主唱</span><div class="sw"></div></button>
     </div></div>
-  <div class="foot"><div id="call" aria-live="polite"><p>踩一顆效果器，學喊她的名字</p></div><button class="btn go" id="toSelect">選歌練應援</button><div class="row"><button class="btn" data-open="help">怎麼練</button><button class="btn" data-open="set">設定</button></div><p>粉絲自製，與 QWER 及所屬公司無關。歌曲由 YouTube 官方播放器播放。<br>更新於 2026/12/30 22:51</p></div>
+  <div class="foot"><div id="call" aria-live="polite"><p>踩一顆效果器，學喊她的名字</p></div><button class="btn go" id="toSelect">選歌練應援</button><div class="row"><button class="btn" data-open="help">怎麼練</button><button class="btn" data-open="set">設定</button></div><p>粉絲自製，與 QWER 及所屬公司無關。歌曲由 YouTube 官方播放器播放。<br>更新於 2026/12/30 23:10</p></div>
 </section>
 <style>
 #select{display:grid;grid-template-rows:auto 1fr;overflow:hidden}
@@ -74,6 +74,8 @@ main{height:100%;position:relative}.scr{position:absolute;inset:0;overflow-y:aut
 .dlg{z-index:5;background:var(--y)}.dlg .top{position:sticky;top:0;background:var(--y);z-index:1;width:min(100%,640px);margin:auto}
 .set{display:grid;gap:4px}.set label{font-weight:900}input[type=range]{width:100%;height:44px;accent-color:var(--k)}
 #prac{background:var(--y)}
+#ly{background:var(--k);color:var(--w);border-radius:12px;padding:14px 16px;display:grid;gap:10px;text-align:center}#lyT{display:grid;gap:4px;white-space:pre-line;overflow-wrap:anywhere}#lyT:empty{display:none}#lyT p{color:#bdb5a8;font-size:15px;line-height:1.4}#lyT p.on{color:var(--y);font-weight:900;font-size:clamp(19px,5vw,24px)}#lyT.all{max-height:200px;overflow-y:auto}
+#lyB .btn{color:var(--k);padding-block:4px}#lyI{width:100%;font:inherit;background:var(--w);color:var(--k);border:3px solid var(--k);border-radius:8px;padding:10px}
 .pwrap{width:min(100%,1180px);margin:auto;padding:0 16px 96px;display:grid;gap:14px}
 #pT{font:400 clamp(28px,7vw,46px)/1.05 var(--big);overflow-wrap:anywhere}#pBy{font-weight:900;font-size:14px}
 #pv{aspect-ratio:16/9;min-height:200px;width:100%;background:#000;position:relative}#pv iframe{display:block;width:100%;height:100%;border:0;position:absolute;inset:0}
@@ -89,7 +91,7 @@ main{height:100%;position:relative}.scr{position:absolute;inset:0;overflow-y:aut
 .pbar{position:fixed;left:0;right:0;bottom:0;background:var(--k);padding:10px 16px;display:grid;grid-template-columns:52px minmax(0,460px) auto 52px;justify-content:center;gap:10px;z-index:2}.pbar .btn{padding-inline:4px}.pbar #pOk{padding-inline:12px}.pbar #pOk[aria-pressed=true]{background:var(--g)}#cW{display:flex;gap:8px;justify-content:center}#cW span{border:3px solid var(--k);border-radius:99px;padding:0 12px;font-weight:900;font-size:14px}#pL button.ok i::after{content:"✓";display:block;font-weight:900;color:#0b7a37}.pbar .go{background:var(--y);color:var(--k)}.pbar .go:hover{background:#ffe066}
 @media(min-width:900px){.pwrap{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start;column-gap:24px}.pwrap>header{grid-column:1/-1}.pr{display:grid;gap:14px}#pL{max-height:52vh;overflow-y:auto}}
 @media(min-width:900px){.pl,.pr{display:grid;gap:14px}}
-@media(max-width:899px){.pl,.pr{display:contents}#vs{order:0}#pv{order:1}.pc{order:2;min-height:196px;padding:10px 14px}.tog{order:3}.nudge{order:4}.pl>p{order:5}#pL{order:6}.pwrap{gap:12px}#prac .top{padding-block:2px}}
+@media(max-width:899px){.pl,.pr{display:contents}#vs{order:0}#pv{order:1}.pc{order:2;min-height:196px;padding:10px 14px}.tog{order:3}#ly{order:2}.nudge{order:4}.pl>p{order:5}#pL{order:6}.pwrap{gap:12px}#prac .top{padding-block:2px}}
 </style>
 <section class="scr" id="prac" hidden>
   <div class="pwrap">
@@ -99,6 +101,7 @@ main{height:100%;position:relative}.scr{position:absolute;inset:0;overflow-y:aut
       <div class="nudge"><button class="btn" id="nE">提早 0.1 秒</button><span id="nV" aria-live="polite"></span><button class="btn" id="nL">延後 0.1 秒</button></div>
       <p style="font-size:14px" id="nH"></p></div>
     <div class="pr"><div class="pc" id="pc"><p id="cN"></p><p id="cT"></p><p id="cW"></p><p id="cK" lang="ko"></p><p id="cE"></p><p id="cR"></p><p id="cM"></p><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><p id="cX"></p></div>
+      <div id="ly"><div id="lyT" lang="ko" aria-live="off"></div><div class="row" id="lyB"></div></div>
       <ol id="pL"></ol></div>
   </div>
   <div class="pbar"><button class="btn" id="pP" aria-label="上一句">‹</button><button class="btn go" id="pGo">開始練習</button><button class="btn" id="pOk" aria-pressed="false">會喊了</button><button class="btn" id="pN" aria-label="下一句">›</button></div>
@@ -106,10 +109,15 @@ main{height:100%;position:relative}.scr{position:absolute;inset:0;overflow-y:aut
 <section class="scr dlg" id="help" hidden role="dialog" aria-label="怎麼練"><header class="top"><h2>怎麼練</h2><button data-close>關閉</button></header>
   <div class="body"><p>選一首歌，按「開始練習」。每句開始前有三下提示音，卡片變成粉紅色就開口喊。唸完會自動接下一句。</p>
     <p>跟不上就放慢到 0.75 或 0.5 倍，或打開「重複這句」。會了就按「會喊了」，歌單會記下每首練到幾句。</p>
+    <p>想連歌詞一起看，按「加入歌詞」把歌詞貼上去，就會跟著歌逐句顯示。</p>
     <p>喊名字時用的是本名，不是藝名，所以卡片上會標出是哪位成員。首頁的四顆效果器可以先練這四個名字。</p>
     <p>標「官方應援」的歌有教學影片，可以在影片上方切換。「粉絲應援」是粉絲整理的版本，現場喊法可能不同。</p>
     <p>演唱會前請再看一次教學影片：<a href="https://www.youtube.com/watch?v=6nLIeAkjb_E" target="_blank" rel="noopener">Dear</a>、<a href="https://www.youtube.com/watch?v=vqfSealefyQ" target="_blank" rel="noopener">CEREMONY</a>、<a href="https://www.youtube.com/watch?v=i2fkN1WX1n0" target="_blank" rel="noopener">T.B.H 和 My Name is Malguem</a>（粉絲轉載）。</p>
     <p style="font-size:14px">部分歌曲的速度和起拍時間，參考自 osu! 社群製譜者 Ma1veRia、marina、secXcscX、Dayzeek、Ilham、LycaonMyHusband、fervent、Ma Yuyu 的公開資料；歌詞時間點參考 LRCLIB；應援詞與空耳由粉絲整理。</p></div></section>
+<section class="scr dlg" id="lyd" hidden role="dialog" aria-label="歌詞"><header class="top"><h2 id="lyH"></h2><button data-close>關閉</button></header>
+  <div class="body"><p>把歌詞貼在下面，一行一句。如果是有時間的 LRC 格式，會直接跟著歌跑。沒有時間的話，存好後按「對時間」，邊聽邊點就好。</p>
+    <textarea id="lyI" rows="12" aria-label="歌詞" placeholder="[00:12.30]第一句&#10;[00:15.80]第二句"></textarea><p style="font-size:14px">歌詞只存在這個瀏覽器，不會上傳，也不會跟著分享連結出去。</p>
+    <button class="btn go" id="lyS">儲存歌詞</button><button class="btn" id="lyC">刪除這首的歌詞</button></div></section>
 <section class="scr dlg" id="set" hidden role="dialog" aria-label="設定">
   <header class="top"><h2>設定</h2><button data-close>關閉</button></header>
   <div class="body">
@@ -246,7 +254,7 @@ function loadYT(){return ytApi||=new Promise((ok,no)=>{if(window.YT?.Player)retu
 /* ---------- 鍵盤 ---------- */
 addEventListener('keydown',e=>{
   if(e.ctrlKey||e.metaKey||e.altKey)return;const dlg=document.querySelector('.dlg:not([hidden])');
-  if(screen==='prac'&&!dlg&&!e.repeat){const m={Space:()=>$('pGo').click(),ArrowLeft:()=>$('pP').click(),ArrowRight:()=>$('pN').click()}[e.code];if(m&&!(e.code==='Space'&&e.target.closest?.('button'))){e.preventDefault();m();return}}
+  if(screen==='prac'&&!dlg&&!e.repeat){const m={Space:()=>P?.sync!==undefined&&PY.on?lyMark():$('pGo').click(),ArrowLeft:()=>$('pP').click(),ArrowRight:()=>$('pN').click()}[e.code];if(m&&!(e.code==='Space'&&e.target.closest?.('button'))){e.preventDefault();m();return}}
   if(e.key==='Escape')return closeDlg();const l=['KeyQ','KeyW','KeyE','KeyR'].indexOf(e.code);if(screen==='home'&&!dlg&&l>=0&&!e.repeat)return jam(l);
 });
 
@@ -261,7 +269,7 @@ function openPrac(id){
   cur=i;const s=LIST[i];if(!P||P.s!==s){closePrac();P={s,v:0,at:0,run:false,cued:0}}P.items=pItems(s);P.at=Math.min(P.at,P.items.length-1);
   go('prac');$('prac').scrollTop=0;$('pT').textContent=s.name;$('pBy').textContent=(OFFICIAL.has(id)?'官方應援':'粉絲整理的應援')+`，共 ${P.items.length} 句`;
   $('pL').innerHTML=P.items.map((x,k)=>`<li><button data-k="${k}"><i>${fmt(Math.floor(x.t))}</i><div><b lang="ko">${x.text}</b><span>${split(x.text,x.sub,x.z)[0]}</span></div></button></li>`).join('');
-  $('pL').querySelectorAll('button').forEach(b=>b.onclick=()=>jump(+b.dataset.k,true));drawVer();if(!PP||pvFor!==pk())$('pGo').textContent='開始練習';pTog();card()}
+  $('pL').querySelectorAll('button').forEach(b=>b.onclick=()=>jump(+b.dataset.k,true));drawVer();if(!PP||pvFor!==pk())$('pGo').textContent='開始練習';pTog();card();lyDraw()}
 function drawVer(){const V=vers(P.s);$('vs').hidden=V.length<2;$('vs').innerHTML=V.map((v,i)=>`<button data-v="${i}" aria-pressed="${i===P.v}">${v[0]}</button>`).join('');
   $('vs').querySelectorAll('button').forEach(b=>b.onclick=()=>{const on=PY.on;if(+b.dataset.v===P.v)return;PY.on=false;P.v=+b.dataset.v;P.run=false;P.cued=0;drawVer();card();$('pGo').textContent='開始練習';if(on)pPlay();else if(PP){try{PP.stopVideo()}catch{}pvFor=''}});
   $('nH').textContent=isG()?'教學影片如果整支都偏早或偏晚，在這裡一起調。':'如果提示和歌對不上，在這裡調這一句。'}
@@ -278,24 +286,43 @@ function card(){const x=P.items[P.at],[z,r]=split(x.text,x.sub,x.z),n=x.ids.leng
 const pk=()=>P.s.id+'/'+P.v,voff=()=>vers(P.s)[P.v][2]+(P.v<vers(P.s).length-1?save.vo?.[P.s.id]||0:0);
 const lead=()=>{const b=60/(P.s.bpm||120);return b<.5?b*2:b};
 function pclock(){const p=performance.now()/1000,raw=PP.getCurrentTime(),r=pset().rate;if(PY.on)PY.v+=(p-PY.p)*r;PY.p=p;if(raw!==PY.raw){PY.raw=raw;const e=raw-PY.v;PY.v+=Math.abs(e)>.25||!PY.on?e:e*.12}return PY.v-voff()-save.set.off/1000}
-function seek(){const x=P.items[P.at],t=Math.max(0,x.t-lead()*3-.6);P.cued=0;P.hold=performance.now()+700;const T=t+voff();PP.seekTo(T,true);PY.v=T;PY.raw=-1;PP.playVideo()}
-function jump(k,play){P.at=(k+P.items.length)%P.items.length;P.cued=0;card();if(PP&&pvFor===pk()&&(play||PY.on))seek();else if(play)pPlay()}
+function seek(){const t=tgt();P.cued=0;P.hold=performance.now()+700;const T=t+voff();PP.seekTo(T,true);PY.v=T;PY.raw=-1;PP.playVideo()}
+const tgt=()=>P.sync!==undefined?0:Math.max(0,P.items[P.at].t-lead()*3-.6);
+function jump(k,play){if(P.sync!==undefined){delete P.sync;lyDraw()}P.at=(k+P.items.length)%P.items.length;P.cued=0;card();if(PP&&pvFor===pk()&&(play||PY.on))seek();else if(play)pPlay()}
 async function pPlay(){
   audio();if(!/^https?:$/.test(location.protocol))return busy('YouTube 歌曲要把網頁放上網站才能播放，直接開檔案不行。');
   if(PP&&pvFor===pk()){if(PY.on)return PP.pauseVideo();return P.run?PP.playVideo():seek()}
   const me=P;$('pGo').textContent='影片載入中…';try{await loadYT()}catch{$('pGo').textContent='開始練習';return busy('連不上 YouTube 播放器。請檢查網路或擋廣告的外掛。')}
-  if(P!==me)return;const key=pk(),vid=vers(me.s)[me.v][1];pvFor=key;const st=()=>Math.max(0,P.items[P.at].t-lead()*3-.6)+voff();
+  if(P!==me)return;const key=pk(),vid=vers(me.s)[me.v][1];pvFor=key;const st=()=>tgt()+voff();
   if(PP){PP.loadVideoById({videoId:vid,startSeconds:st()});return}
   const box=document.createElement('div');$('pv').replaceChildren(box);
   PP=new YT.Player(box,{width:'100%',height:'100%',videoId:vid,playerVars:{playsinline:1,rel:0,start:Math.floor(st()),origin:location.origin},events:{onReady:e=>{if(!P)return;if(pk()!==key){pvFor='';$('pGo').textContent='開始練習';return}e.target.playVideo()},onStateChange:pState,onError:e=>{pvFor='';$('pGo').textContent='開始練習';busy('YouTube 播放失敗（代碼 '+e.data+'），請再試一次。')}}})}
-function pState(e){if(!P)return;const on=e.data===1;if(on){PY.raw=-1;PY.p=performance.now()/1000;PY.v=PP.getCurrentTime();if(!P.run&&pset().rate!==1)try{PP.setPlaybackRate(pset().rate)}catch{}const first=!P.run;P.run=true;if(first&&Math.abs(PY.v-voff()-Math.max(0,P.items[P.at].t-lead()*3-.6))>2)seek();if(document.activeElement?.tagName==='IFRAME'){document.activeElement.blur();focus()}}PY.on=on;$('pGo').textContent=on?'暫停':e.data===3?'影片載入中…':P.run?'繼續練習':'開始練習'}
+function pState(e){if(!P)return;const on=e.data===1;if(on){PY.raw=-1;PY.p=performance.now()/1000;PY.v=PP.getCurrentTime();if(!P.run&&pset().rate!==1)try{PP.setPlaybackRate(pset().rate)}catch{}const first=!P.run;P.run=true;if(first&&Math.abs(PY.v-voff()-tgt())>2)seek();if(document.activeElement?.tagName==='IFRAME'){document.activeElement.blur();focus()}}PY.on=on;$('pGo').textContent=on?'暫停':e.data===3?'影片載入中…':P.run?'繼續練習':'開始練習'}
 $('pGo').onclick=pPlay;$('pP').onclick=()=>jump(P.at-1);$('pN').onclick=()=>jump(P.at+1);
 $('pOk').onclick=()=>{const s=P.s,k=P.items[P.at].ids[0],m={...save.ok?.[s.id]};if(m[k])delete m[k];else m[k]=1;save.ok={...save.ok,[s.id]:m};store();card()};
+/* ---------- 歌詞：使用者自己貼，只存在 localStorage ---------- */
+const lyr=()=>save.ly?.[P.s.id]||[],setLy=a=>{const m={...save.ly};if(a.length)m[P.s.id]=a;else delete m[P.s.id];save.ly=m;store()};
+function parseLy(txt){const out=[],plain=[];for(const raw of txt.split(/\r?\n/)){const l=raw.trim(),m=l.match(/^((?:\[\d+:\d+(?:[.:]\d+)?\]\s*)+)(.*)$/);
+    if(m)for(const q of m[1].matchAll(/\[(\d+):(\d+)(?:[.:](\d+))?\]/g))out.push({t:+q[1]*60+ +q[2]+(q[3]?+('.'+q[3]):0),x:m[2].trim()});else if(l&&!/^\[[a-z#]+:.*\]$/i.test(l))plain.push({t:null,x:l})}
+  if(!out.length)return plain;const a=[];for(const o of out.sort((x,y)=>x.t-y.t)){const l=a.at(-1);if(l&&Math.abs(l.t-o.t)<.02&&o.x)l.x+=(l.x?'\n':'')+o.x;else a.push(o)}return a}
+const stamp=t=>`[${String(Math.floor(t/60)).padStart(2,'0')}:${(t%60).toFixed(2).padStart(5,'0')}]`;
+function lyBtn(...b){$('lyB').replaceChildren(...b.map(([t,f])=>{const e=document.createElement('button');e.className='btn';e.textContent=t;e.onclick=f;return e}))}
+function lyRows(rows){$('lyT').replaceChildren(...rows.map(([x,on])=>{const p=document.createElement('p');p.textContent=x||'♪';if(on)p.className='on';return p}))}
+function lyDraw(){const a=lyr();P.lk=-9;$('lyT').className='';
+  if(P.sync!==undefined){const i=P.sync;lyRows([[i?a[i-1].x:'聽到下面這句開始唱，就按「這句開始」'],[a[i].x,1],...(a[i+1]?[[a[i+1].x]]:[])]);return lyBtn([`這句開始（${i+1}／${a.length}）`,lyMark],['取消',()=>{delete P.sync;lyDraw()}])}
+  if(!a.length){lyRows([]);return lyBtn(['加入歌詞',lyOpen])}
+  if(a.some(l=>l.t===null)){$('lyT').className='all';lyRows(a.map(l=>[l.x]));return lyBtn(['對時間',lySync],['編輯歌詞',lyOpen])}
+  lyTick(-1);lyBtn(['編輯歌詞',lyOpen],['重新對時間',lySync])}
+function lyTick(t){if(P.sync!==undefined)return;const a=lyr();if(!a.length||a[0].t===null)return;let k=-1;while(k<a.length-1&&a[k+1].t<=t)k++;if(k===P.lk)return;P.lk=k;lyRows([[k>0?a[k-1].x:' '],[k<0?'♪':a[k].x,1],[a[k+1]?.x||' ']])}
+function lyOpen(){$('lyH').textContent=P.s.name+' 歌詞';$('lyI').value=lyr().map(l=>l.x.split('\n').map(x=>(l.t===null?'':stamp(l.t))+x).join('\n')).join('\n');$('lyC').hidden=!lyr().length;$('lyd').hidden=false;$('lyI').focus()}
+$('lyS').onclick=()=>{delete P.sync;setLy(parseLy($('lyI').value));$('lyd').hidden=true;lyDraw()};$('lyC').onclick=()=>{delete P.sync;setLy([]);$('lyd').hidden=true;lyDraw()};
+function lySync(){P.sync=0;P.tm=[];P.at=0;card();lyDraw();if(PP&&pvFor===pk())seek();else pPlay()}
+function lyMark(){if(!PY.on)return;P.tm.push(Math.max(0,Math.round((pclock()-.15*pset().rate)*100)/100));if(++P.sync>=lyr().length){const T=P.tm;delete P.sync;setLy(lyr().map((l,i)=>({t:T[i],x:l.x})))}lyDraw()}
 function nudge(d){if(isG()){save.vo={...save.vo,[P.s.id]:Math.round(((save.vo?.[P.s.id]||0)+d)*10)/10};store();P.cued=0;return card()}
   const s=P.s,x=P.items[P.at],m={...save.nud?.[s.id]};for(const i of x.ids){const v=Math.round((nud(s,i)+d)*10)/10;if(v)m[i]=v;else delete m[i]}save.nud={...save.nud,[s.id]:m};store();const id=x.ids[0];P.items=pItems(s);P.at=Math.max(0,P.items.findIndex(y=>y.ids.includes(id)));P.cued=0;$('pL').querySelectorAll('i').forEach((el,k)=>{if(P.items[k])el.textContent=fmt(Math.floor(P.items[k].t))});card()}
 $('nE').onclick=()=>nudge(-.1);$('nL').onclick=()=>nudge(.1);
 function pFrame(){
-  if(!P||!P.run||!PY.on||!PP)return;const t=pclock(),o=pset(),L=lead();let x=P.items[P.at];if(performance.now()<(P.hold||0)&&t>x.e)return;
+  if(!P||!P.run||!PY.on||!PP)return;const t=pclock(),o=pset(),L=lead();lyTick(t);if(P.sync!==undefined)o.loop=o.cue=false;let x=P.items[P.at];if(performance.now()<(P.hold||0)&&t>x.e)return;
   if(o.loop){if(t>x.e+.8)return seek()}
   else{let k=P.at;if(t<x.t-L*3-1.5){k=P.items.findIndex(y=>t<y.e+.25);if(k<0)k=P.at}else while(k<P.items.length-1&&t>=Math.min(P.items[k].e+.25,P.items[k+1].t-.15))k++;if(k!==P.at){P.at=k;P.cued=0;card();x=P.items[k]}}
   const left=x.t-t,prev=P.items[P.at-1],n=left<=0?3:left<L?3:left<2*L?2:left<3*L?1:0;
